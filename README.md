@@ -1,14 +1,13 @@
 # Overview
-This project is not intended to be a guide. I am documenting how I was able to build a controller as a beginner. This project was primarily a learning experience for me, and I hope to share what I learned.
 
-A Sound Voltex controller itself has 7 buttons and 2 rotary encoders. The photo below shows the controls of a real cabinet.
+an sdvx controller itself has 7 buttons and 2 rotary encoders. the photo below shows the controls of a real cabinet
 
 ![SOUND VOLTEX controls](https://upload.wikimedia.org/wikipedia/commons/6/6e/SOUND_VOLTEX_Controls.JPG)
 
 <small>image credit: https://ja.wikipedia.org/wiki/%E5%88%A9%E7%94%A8%E8%80%85:Sanjo</small>
 
 # Demonstration
-Below is the final product of what I made:
+final product
 
 ![Completed controller](media/controller/complete.jpg)
 
